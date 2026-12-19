@@ -1,27 +1,4 @@
 {
-  "provider": {
-    "9router": {
-      "npm": "@ai-sdk/openai-compatible",
-      "options": {
-        "baseURL": "http://localhost:20128/v1",
-        "apiKey": "sk-7ce47435c6cb1855-0meslv-8b61e7c4"
-      },
-      "models": {
-        "openclaw": {
-          "name": "openclaw",
-          "modalities": {
-            "input": [
-              "text",
-              "image"
-            ],
-            "output": [
-              "text"
-            ]
-          }
-        }
-      }
-    }
-  },
   "mcp": {
     "servers": {
       "filesystem": {
@@ -73,12 +50,12 @@
       }
     }
   },
-  "model": "9router/openclaw",
+  "model": "openclaw",
   "agent": {
     "explorer": {
       "description": "Fast explorer subagent for codebase exploration",
       "mode": "subagent",
-      "model": "9router/openclaw"
+      "model": "openclaw"
     }
   }
 }
